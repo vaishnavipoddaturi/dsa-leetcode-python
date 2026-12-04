@@ -1,5 +1,5 @@
 """
-Question: Subtract the Products and Sum of Digits of an Integer
+Question: 1281. Subtract the Products and Sum of Digits of an Integer
 Difficulty: Easy
 Topics: Math, Mid Level, Weekly Contest 166
 
