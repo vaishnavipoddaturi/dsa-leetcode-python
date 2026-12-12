@@ -6,7 +6,7 @@ Topics: Number Theory, Prime Number Sieve, Math, Sieve Theory, Array
 Approach: First generate the list of primes using Sieve of Erastosthenes theorem. Make sure the list only contains bool values. Just return the sum of the list. That returns count of number of True elements in the list.
 
 Complexity:
-- Time:
+- Time: x
 - Space:
 """
 
