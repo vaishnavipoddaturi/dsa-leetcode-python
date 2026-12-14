@@ -6,7 +6,7 @@ Topics: Math, Recursion
 Approach: Instead of multiplying x by itself n times, keep squaring x and cutting n in half to jump to the answer way faster. Whenever n is odd, multiply the current x into your answer and subtract 1 from n. If n started out negative, do the exact same steps as if it were positive, then flip the final answer (1 / result) at the very end.
 
 Complexity:
-- Time: O(log n)
+- Time: O(log n) 
 - Space: O(1)
 """
 
