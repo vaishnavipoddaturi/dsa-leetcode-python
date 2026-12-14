@@ -11,9 +11,9 @@ Complexity:
 """
 
 class Solution():
-  def xPown(self, x, n):
+  def xPown(self, x, n): 
     if n == 0:
-      return 1 
+      return 1  
 
     is_negative = n < 0
     if is_negative:
