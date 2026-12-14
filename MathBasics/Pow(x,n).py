@@ -7,7 +7,7 @@ Approach: Instead of multiplying x by itself n times, keep squaring x and cuttin
 
 Complexity:
 - Time: O(log n) 
-- Space: O(1)
+- Space: O(1) 
 """
 
 class Solution():
